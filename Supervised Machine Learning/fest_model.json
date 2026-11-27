@@ -1,0 +1,12 @@
+{
+  "model_type": "threshold",
+  "feature_index": 1,
+  "feature_names": [
+    "reg_days_before",
+    "hostel_distance_km"
+  ],
+  "threshold": 5.6220202020202015,
+  "direction": "below",
+  "positive_class_rule": "below",
+  "train_accuracy": 0.7428571428571429
+}
