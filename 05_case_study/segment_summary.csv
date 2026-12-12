@@ -1,0 +1,5 @@
+segment,segment_name,subscriber_count,age,monthly_recharge_inr,data_gb,call_minutes
+0,Budget Light Users,140,28.33,213.81,10.98,256.26
+1,Premium Heavy Users,94,43.37,838.24,95.81,1174.57
+2,Balanced Data Users,75,28.44,477.0,47.87,690.08
+3,Mature Moderate Users,83,46.49,459.01,40.98,624.73
