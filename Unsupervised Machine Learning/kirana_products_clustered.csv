@@ -1,0 +1,39 @@
+product_name,category,monthly_units_sold,price_inr,margin_pct,shelf_life_days,ward_scipy_cluster,ward_sklearn_cluster
+Rice,staples,188.94,93.34,14.3,293.31,1,0
+Wheat Flour,staples,175.79,92.19,16.16,266.86,1,0
+Toor Dal,staples,171.55,101.51,12.07,223.7,1,0
+Moong Dal,staples,184.36,72.04,9.55,220.32,1,0
+Chana Dal,staples,161.77,98.77,11.18,190.57,1,0
+Sugar,staples,206.38,92.29,13.14,190.13,1,0
+Salt,staples,170.2,96.33,10.7,253.15,1,0
+Cooking Oil,staples,169.19,91.5,11.8,304.83,1,0
+Poha,staples,179.76,82.31,14.65,197.27,1,0
+Besan,staples,183.76,71.48,10.34,246.89,1,0
+Rava,staples,193.29,97.06,12.77,229.46,1,0
+Jaggery,staples,153.39,86.36,12.08,277.0,1,0
+Tea,staples,186.19,73.84,13.65,226.52,1,0
+Atta,staples,167.82,102.34,15.06,272.59,1,0
+Potato Chips,snacks,112.41,23.45,22.99,193.9,1,0
+biscuits,snacks,117.81,24.07,18.68,96.17,1,0
+Namkeen,snacks,137.19,31.78,21.78,195.16,1,0
+Chocolate,snacks,130.42,21.77,23.08,219.21,1,0
+Cookies,snacks,124.46,32.82,14.14,186.99,1,0
+Noodles,snacks,126.31,23.5,22.28,60.56,1,0
+Popcorn,snacks,121.7,26.79,26.43,126.68,1,0
+Peanuts,snacks,112.87,22.49,24.75,164.79,1,0
+Chikki,snacks,117.05,27.57,22.29,193.59,1,0
+wafers,snacks,114.47,23.36,20.82,84.14,1,0
+Cake,snacks,129.44,26.31,22.02,139.44,1,0
+Crackers,snacks,103.77,22.9,20.97,113.9,1,0
+Bath Soap,daily-use,73.39,69.04,33.66,429.6,1,0
+Toothpaste,daily-use,77.58,64.26,22.24,418.54,1,0
+Shampoo,daily-use,75.6,89.63,27.42,436.59,1,0
+Detergent,daily-use,74.65,53.31,31.43,461.36,1,0
+Dishwash Bar,daily-use,82.91,55.91,32.21,342.9,1,0
+Toilet Cleaner,daily-use,80.87,86.9,25.03,388.85,1,0
+Toothbrush,daily-use,76.0,59.97,23.35,423.77,1,0
+Handwash,daily-use,64.38,69.74,25.24,505.25,1,0
+Floor Cleaner,daily-use,67.17,61.78,30.44,352.3,1,0
+Tissue,daily-use,77.27,78.07,23.18,430.15,1,0
+Imported Saffron Gift Box,oddball,8.0,4200.0,62.0,900.0,3,1
+Bulk Industrial Ice,oddball,950.0,3.0,1.0,1.0,2,2

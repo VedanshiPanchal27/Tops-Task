@@ -1,0 +1,6 @@
+merge,cluster_1,cluster_2,merge_distance,new_size
+1,Toothbrush,Tissue,0.052428,2
+2,Potato Chips,Chikki,0.07804,2
+3,Rava,Tea,0.109405,2
+4,Salt,Besan,0.117067,2
+5,Toothpaste,(Toothbrush + Tissue),0.119245,3

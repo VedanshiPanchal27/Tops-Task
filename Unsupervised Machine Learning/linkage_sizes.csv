@@ -1,0 +1,6 @@
+run,smallest_cluster,middle_cluster,largest_cluster,cluster_sizes
+single_euclidean,1,1,36,"[1, 1, 36]"
+complete_euclidean,1,1,36,"[1, 1, 36]"
+average_euclidean,1,1,36,"[1, 1, 36]"
+ward_euclidean,1,1,36,"[1, 1, 36]"
+average_manhattan,1,1,36,"[1, 1, 36]"

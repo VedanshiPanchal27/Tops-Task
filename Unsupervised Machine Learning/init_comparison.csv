@@ -1,0 +1,3 @@
+initialisation,inertia_mean,inertia_min,inertia_max,n_iter_mean,n_iter_min,n_iter_max
+k-means++,59.713563947201024,59.713563947201024,59.713563947201024,5.1,4,6
+random,71.20113162092163,59.713563947201024,89.13310480925479,7.1,4,9
